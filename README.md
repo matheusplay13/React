@@ -22,3 +22,4 @@ cd react-escola
 npm install
 # ou
 yarn install
+
