@@ -1,27 +1,24 @@
 # 🏫 React Escola
 
-Site institucional para apresentação da escola, desenvolvido com frontend em React e backend em Java.
+Projeto escolar desenvolvido em React para apresentar informações sobre uma escola, incluindo história, cursos, equipe e contato.
 
-## 🚀 Tecnologias Utilizadas
+## 🚀 Tecnologias
 
-- Frontend:
-  - [React](https://reactjs.org/)
-  - [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-  - [HTML5](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
-  - [CSS3](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+- React
+- JavaScript
+- HTML5
+- CSS3
 
-- Backend:
-  - [Java](https://www.java.com/pt-BR/)
-  - [Spring Boot](https://spring.io/projects/spring-boot) (se usar)
-  - Banco de dados (ex: MySQL, PostgreSQL, etc.)
-
-## 📦 Instalação
-
-### Backend
+## 📦 Como instalar
 
 ```bash
-# Acesse a pasta do backend
-cd backend
+# Clone o repositório
+git clone https://github.com/seu-usuario/react-escola.git
 
-# Compile e rode o projeto Java (exemplo com Maven)
-mvn spring-boot:run
+# Entre na pasta do projeto
+cd react-escola
+
+# Instale as dependências
+npm install
+# ou
+yarn install
